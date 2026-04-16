@@ -1,0 +1,59 @@
+.board {
+  margin-top: 20px;
+}
+.cell {
+  width: calc(100% / 9);
+  aspect-ratio: 1 / 1;
+  font-size: clamp(10px, 2.5vw, 16px);
+  border: 1px solid #999;
+}
+.block-right {
+  border-right: 3px solid black;
+}
+
+.block-bottom {
+  border-bottom: 3px solid black;
+}
+.selected {
+   outline: 3px solid #000;
+}
+.error_value {
+  background-color: rgb(182, 75, 75);
+    transition: 0.2s;
+}
+.loaded {
+  background-color: #e0e0e0;
+  font-weight: bold;
+}
+.board-wrapper {
+  width: 90vw;
+  max-width: 340px;
+}
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+  overflow: hidden;
+}
+h1 {
+  font-size: 24px;
+}
+
+@media (max-width: 500px) {
+  h1 {
+    font-size: 20px;
+  }
+}
+button {
+  font-size: 14px;
+}
+* {
+  box-sizing: border-box;
+}
+.correct {
+  background-color: #abe4ae; 
+  transition: 0.2s;
+}
